@@ -1,6 +1,4 @@
 Welcome to the Opencart Customer Browsed History wiki!
-Installation Instructions
-=================================
 This installation instructions assume that you are running either fresh or customized installation of OpenCart.
 
 1. Using the Extension Installer
